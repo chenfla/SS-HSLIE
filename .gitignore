@@ -1,0 +1,31 @@
+__pycache__/
+*.py[cod]
+*$py.class
+
+### VisualStudioCode ###
+.vscode/
+
+mlruns/
+checkpoint/*
+data/*
+logs/*
+results/*
+
+# 我们新增的脚本
+setup_cv.py
+test_noncv.py
+visualize_results.py
+visualize_enhanced.py
+config/config_cv_template.yml
+config/config_cv_fold*.yml
+config/config_indoor.yml
+config/config_outdoor.yml
+data/*
+data/test/*
+data/test_results/*
+data/eval_results/*
+!checkpoint/.gitkeep
+!data/.gitkeep
+!data/test/.gitkeep
+!data/test_results/.gitkeep
+!data/eval_results/.gitkeep
